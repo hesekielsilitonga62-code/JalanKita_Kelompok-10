@@ -7,7 +7,13 @@ const { Pool } = require("pg");
 const connectionString =
   process.env.DATABASE_URL || "postgresql://postgres:postgres@localhost:5432/jalankita";
 
-const pool = new Pool({ connectionString });
+const isLocal =
+  connectionString.includes("localhost") || connectionString.includes("127.0.0.1");
+
+const pool = new Pool({
+  connectionString,
+  ssl: isLocal ? false : { rejectUnauthorized: false },
+});
 
 async function initDb() {
   const schemaPath = path.join(__dirname, "../../schema.sql");
