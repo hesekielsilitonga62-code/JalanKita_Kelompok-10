@@ -4,8 +4,10 @@ const express = require("express");
 const cors = require("cors");
 const { createPublicRouter } = require("./routes/public");
 const { createAdminRouter } = require("./routes/admin");
+// Sesuaikan path di bawah ini dengan file tempat kamu membuat `pool` (PostgreSQL/Supabase)
+const { pool } = require("./db");
 
-function createApp(pool) {
+function createApp(dbPool) {
   const app = express();
   app.use(cors());
   app.use(express.json({ limit: "10mb" }));
@@ -19,10 +21,14 @@ function createApp(pool) {
     });
   });
 
-  app.use("/api", createPublicRouter(pool));
-  app.use("/api/admin", createAdminRouter(pool));
+  app.use("/api", createPublicRouter(dbPool));
+  app.use("/api/admin", createAdminRouter(dbPool));
 
   return app;
 }
 
-module.exports = { createApp };
+const app = createApp(pool);
+
+module.exports = app;
+module.exports.app = app;
+module.exports.createApp = createApp;
