@@ -4,8 +4,7 @@ const express = require("express");
 const cors = require("cors");
 const { createPublicRouter } = require("./routes/public");
 const { createAdminRouter } = require("./routes/admin");
-// Sesuaikan path di bawah ini dengan file tempat kamu membuat `pool` (PostgreSQL/Supabase)
-const { pool } = require("./db");
+const { pool } = require("./db/pool");
 
 function createApp(dbPool) {
   const app = express();
