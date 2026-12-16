@@ -1,0 +1,48 @@
+/* ============================================================
+   10. HALAMAN PRIVASI
+   ============================================================ */
+.privacy-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 16px;
+}
+.privacy-grid .card {
+  padding: 26px;
+  grid-column: span 6;
+}
+.privacy-grid .card:nth-child(1) {
+  grid-column: span 7;
+  background: var(--mint);
+}
+.privacy-grid .card:nth-child(2) {
+  grid-column: span 5;
+}
+.privacy-grid .card:nth-child(3) {
+  grid-column: span 5;
+}
+.privacy-grid .card:nth-child(4) {
+  grid-column: span 7;
+  background: var(--mint);
+}
+.privacy-grid h2 {
+  margin: 12px 0 8px;
+  font-size: 22px;
+}
+.privacy-grid p {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0;
+}
+.privacy-grid .bubble {
+  background: var(--mint);
+}
+.privacy-grid .card:nth-child(1) .bubble,
+.privacy-grid .card:nth-child(4) .bubble {
+  background: #fff;
+}
+.privacy-grid .bubble.orange {
+  background: #fff2df;
+}
+.privacy-grid .bubble.blue {
+  background: #e7f1f8;
+}

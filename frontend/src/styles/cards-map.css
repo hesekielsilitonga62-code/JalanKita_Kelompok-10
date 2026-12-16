@@ -1,0 +1,241 @@
+/* ============================================================
+   7. KARTU, PETA, DAFTAR LAPORAN, LABEL STATUS
+   ============================================================ */
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r-m);
+  overflow: hidden;
+}
+.cardpad {
+  padding: 22px;
+}
+
+.map-grid {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  gap: 18px;
+}
+.map-panel {
+  position: relative;
+}
+.map-top {
+  padding: 14px 16px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+}
+.map-top strong {
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.select,
+input[type="text"],
+input[type="password"] {
+  border: 1px solid #c3d4ca;
+  background: #fff;
+  color: var(--ink);
+  border-radius: var(--r-s);
+  padding: 10px 12px;
+  min-width: 0;
+}
+.select:focus,
+input:focus {
+  border-color: var(--green);
+}
+.map {
+  position: relative;
+  overflow: hidden;
+  background: #e2ecdf;
+  aspect-ratio: 1.75;
+  min-height: 250px;
+}
+.map svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.map .pinlayer {
+  position: absolute;
+  inset: 0;
+}
+.map-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 33px;
+  height: 33px;
+  border: 3px solid #fff;
+  border-radius: 50% 50% 50% 10%;
+  rotate: -45deg;
+  box-shadow: 0 2px 8px #263b3460;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 0;
+  transition: scale 0.15s;
+}
+.map-pin:hover {
+  scale: 1.12;
+}
+.map-pin span {
+  rotate: 45deg;
+}
+.map-pin.wait {
+  background: #c98414;
+}
+.map-pin.verified {
+  background: #2a7a9f;
+}
+.map-pin.fixed {
+  background: #21885b;
+}
+.map-pin.rejected {
+  background: #6c7475;
+}
+.map-pin.quarantine {
+  background: #8d608d;
+}
+.map-pin.selected {
+  outline: 3px solid var(--deep);
+  outline-offset: 2px;
+  z-index: 2;
+  scale: 1.15;
+}
+.map-note {
+  position: absolute;
+  bottom: 9px;
+  left: 9px;
+  font-size: 11px;
+  background: #ffffffec;
+  border: 1px solid #d9e4dc;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #40564a;
+  pointer-events: none;
+}
+.legend {
+  padding: 12px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.dot {
+  height: 9px;
+  width: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  flex: none;
+}
+
+.reportlist {
+  display: flex;
+  flex-direction: column;
+  max-height: 430px;
+  overflow: auto;
+}
+.reportrow,
+.adminrow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+  padding: 14px 16px;
+}
+.reportrow:hover,
+.adminrow:hover {
+  background: #f1f8f3;
+}
+.reportrow.selected,
+.adminrow.selected {
+  background: var(--mint);
+  box-shadow: inset 4px 0 0 var(--green);
+}
+.reportrow:last-child {
+  border-bottom: 0;
+}
+.reportrow strong,
+.adminrow strong {
+  display: block;
+  font-size: 14px;
+}
+.reportrow small,
+.adminrow small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.rrtext {
+  flex: 1;
+  min-width: 0;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.pill.wait {
+  background: #fff0d7;
+  color: #8a5210;
+}
+.pill.verified {
+  background: #e7f1fa;
+  color: #245f8b;
+}
+.pill.fixed {
+  background: #e5f5e9;
+  color: #176c42;
+}
+.pill.rejected {
+  background: #edf0f0;
+  color: #566062;
+}
+.pill.quarantine {
+  background: #f5e9f5;
+  color: #78517c;
+}
+.pill.high {
+  background: #fdeae5;
+  color: #a6402d;
+}
+.pill.medium {
+  background: #fff1d9;
+  color: #8a5a12;
+}
+.pill.low {
+  background: #e8f2ec;
+  color: #2f7250;
+}
+
+.detailbox {
+  border-top: 1px solid var(--line);
+  padding: 14px 16px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.detailbox strong {
+  color: var(--ink);
+}

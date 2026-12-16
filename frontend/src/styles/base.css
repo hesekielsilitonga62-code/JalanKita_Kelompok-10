@@ -1,0 +1,86 @@
+/* ============================================================
+   1. TOKEN DESAIN — warna, radius, bayangan, font (ubah di sini untuk ganti tema)
+   ============================================================ */
+:root {
+  --green: #145f4a;
+  --deep: #0b2f26;
+  --mint: #e9f5ef;
+  --amber: #f0b13a;
+  --amber-soft: #ffd88a;
+  --amber-ink: #3d2800;
+  --orange: #b75c13;
+  --ink: #142b27;
+  --muted: #566860;
+  --line: #dbe6e0;
+  --bg: #f5f8f6;
+  --r-s: 8px;
+  --r-m: 14px;
+  --r-l: 24px;
+  --lift: 0 14px 34px #0b2f2620;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+}
+
+/* ============================================================
+   2. DASAR — reset, body, judul, fokus keyboard
+   ============================================================ */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.55 var(--font-body);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+a {
+  color: var(--green);
+}
+
+:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+.hero :focus-visible,
+.pledge-band :focus-visible {
+  outline-color: var(--amber);
+}
+
+.wrap {
+  max-width: 1240px;
+  margin: auto;
+  padding: 0 28px;
+}
+.hide {
+  display: none !important;
+}
+.subtle {
+  font-size: 13px;
+  color: var(--muted);
+}

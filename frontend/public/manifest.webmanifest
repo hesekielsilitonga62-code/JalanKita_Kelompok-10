@@ -1,0 +1,16 @@
+{
+  "name": "JalanKita — Lapor Aman, Jalan Nyaman",
+  "short_name": "JalanKita",
+  "description": "Lapor jalan rusak tanpa akun, tanpa mengorbankan privasi, tanpa menyalahkan siapa pun.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f6",
+  "theme_color": "#0b2f26",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

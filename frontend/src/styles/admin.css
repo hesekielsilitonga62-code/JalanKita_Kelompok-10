@@ -1,0 +1,118 @@
+/* ============================================================
+   9. DASHBOARD PETUGAS
+   ============================================================ */
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 18px;
+}
+.admin-list {
+  max-height: 440px;
+  overflow: auto;
+}
+.admin-photo {
+  width: 100%;
+  max-height: 190px;
+  object-fit: contain;
+  background: #e9efeb;
+  border-radius: 10px;
+}
+.admin-sample {
+  padding: 26px;
+  background: #eef4ef;
+  border-radius: 10px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+.admin-detail h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+.admin-detail p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.admin-detail .field {
+  margin: 12px 0;
+}
+.audit-wrap {
+  overflow: auto;
+}
+.audit {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+.audit th {
+  text-align: left;
+  background: #f3f7f4;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.audit td,
+.audit th {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.audit td:first-child {
+  white-space: nowrap;
+}
+.empty {
+  padding: 26px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Gerbang login petugas dua langkah */
+.gate {
+  max-width: 520px;
+  margin: auto;
+  text-align: center;
+}
+.gate-icon {
+  margin: 0 auto 12px;
+}
+.gate h2 {
+  margin: 0 0 8px;
+}
+.gate .field {
+  text-align: left;
+}
+.gate input {
+  width: 100%;
+}
+.gate-code {
+  font: 800 22px var(--font-display);
+  letter-spacing: 0.18em;
+  color: var(--green);
+}
+.form-error {
+  min-height: 1.4em;
+  margin: 10px 0 0;
+  color: #a82c26;
+  font-size: 14px;
+  font-weight: 600;
+}
+.btn-full {
+  width: 100%;
+}
+
+/* Panel detail laporan */
+.detail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.detail-head h3 {
+  margin: 0;
+}
+.detail-summary {
+  margin: 12px 0;
+}
